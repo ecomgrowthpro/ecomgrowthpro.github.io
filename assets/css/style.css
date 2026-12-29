@@ -1109,3 +1109,29 @@ main { background: var(--ivory); }
   .trust-track { flex-wrap: wrap; justify-content: center; row-gap: 12px; }
   .trust-track[aria-hidden] { display: none; }
 }
+
+/* Packages and pricing */
+.price-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; align-items: stretch; }
+.price-card { background: #fff; border: 1px solid var(--line-light); border-radius: 14px; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px; }
+.price-card h3 { margin: 0; font-size: 1.2rem; }
+.price-card .price { margin: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.price-card .price b { font-family: var(--serif); font-size: 1.9rem; font-weight: 800; color: var(--charcoal); letter-spacing: -.02em; }
+.price-card .price span { font-size: .9rem; color: #5B6676; }
+.price-card .muted { margin: 0; }
+.price-card .checklist { margin: 4px 0 8px; flex: 1; }
+.price-card .btn { align-self: stretch; text-align: center; justify-content: center; }
+.price-card--feat { border: 2px solid var(--blue); box-shadow: 0 18px 40px -24px rgba(31,91,216,.45); }
+.price-card--feat .price b { color: var(--blue); }
+.price-note { margin-top: 22px; }
+@media (max-width: 1100px) { .price-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .price-grid { grid-template-columns: 1fr; } }
+/* New year band */
+.ny-band { background: linear-gradient(100deg, #0D1B2E 0%, #12305E 60%, #0B4A35 100%); color: #fff; }
+.ny-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 34px 0; flex-wrap: wrap; }
+.ny-inner h2 { margin: 0; color: #fff; font-size: clamp(1.4rem, 2.6vw, 2rem); }
+.ny-inner p { margin: 6px 0 0; color: #C9D5EA; max-width: 60ch; }
+.ny-inner .btn-row { margin: 0; }
+
+.price-card .price--quote b { font-size: 1.45rem; }
+.offer-link { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.offer-link:hover { color: #DCE6FF; }
